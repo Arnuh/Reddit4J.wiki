@@ -15,7 +15,7 @@ Credentials credentials = new Credentials("Username", "Password");
 
 ScriptClientConfig config = new ScriptClientConfig(personalUseScript, userAgent, credentials);
 
-client = new RedditUserClient(config);
+RedditUserClient client = new RedditUserClient(config);
 ```
 
 ## 1. Building a Personal Use Script 
