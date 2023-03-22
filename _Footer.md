@@ -1,0 +1,1 @@
+Something wrong? [Open an issue.](https://github.com/Arnuh/Reddit4J/issues) Something missing? [Open a pull request.](https://github.com/Arnuh/Reddit4J/pulls)
